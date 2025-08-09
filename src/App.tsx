@@ -13,7 +13,6 @@ function App() {
           element={
             <>
               <Client />
-              <FindPw />
               <Footer />
             </>
           }
